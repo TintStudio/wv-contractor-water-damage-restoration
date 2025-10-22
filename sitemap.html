@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitemap - {{company_name}} | West Virginia</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 1200px; margin: 0 auto; padding: 20px; }
+        h1 { color: #333; }
+        .sitemap-section { margin: 30px 0; }
+        .sitemap-section h2 { color: #0066cc; border-bottom: 2px solid #0066cc; padding-bottom: 10px; }
+        ul { list-style: none; padding: 0; }
+        li { padding: 8px 0; }
+        a { color: #0066cc; text-decoration: none; font-size: 16px; }
+        a:hover { text-decoration: underline; }
+        .page-description { color: #666; font-size: 14px; margin-left: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Sitemap - {{company_name}}</h1>
+    <p>{{slogan}} | Serving West Virginia</p>
+    <p>Contact us: <a href="tel:{{phone_number}}">{{phone_number}}</a> | <a href="mailto:{{email}}">{{email}}</a></p>
+    
+    <div class="sitemap-section">
+        <h2>Main Pages</h2>
+        <ul>
+            <li><a href="https://wv-contractor-services.vercel.app/">Home</a></li>
+            <li><a href="https://wv-contractor-services.vercel.app/google4eded4aecb6742ee.html">Google4Eded4Aecb6742Ee</a></li>
+        </ul>
+    </div>
+
+    <div class="sitemap-section">
+        <h2>Contact Information</h2>
+        <p><strong>{{company_name}}</strong></p>
+        <p>West Virginia</p>
+        <p>Phone: <a href="tel:{{phone_number}}">{{phone_number}}</a></p>
+        <p>Email: <a href="mailto:{{email}}">{{email}}</a></p>
+    </div>
+</body>
+</html>
